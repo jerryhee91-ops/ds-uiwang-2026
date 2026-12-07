@@ -2,7 +2,7 @@
 
 의왕고등학교 2026학년도 2학기 『데이터 과학』 수업에서 실제로 쓰는 학생용·교사용 웹 교재입니다. 코드는 AI에게 맡기고 학생은 **질문 설정·데이터 감식·결과 해석·한계 인식**을 배우는 바이브 코딩 수업으로 설계했습니다.
 
-**교재 보기** → <https://greatsong.github.io/ds-danggok-2026/>
+**교재 보기** → <https://jerryhee91-ops.github.io/ds-uiwang-2026/>
 **다른 학교에서 쓰기** → [포크와 커스텀 안내서](https://greatsong.github.io/ds-danggok-2026/fork-guide.html)
 
 빌드 도구가 없습니다. HTML·CSS·JavaScript 파일을 GitHub Pages가 그대로 서빙합니다. 파일을 고치고 커밋하면 1~3분 뒤 반영됩니다.
